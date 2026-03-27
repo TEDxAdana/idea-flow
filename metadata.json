@@ -1,0 +1,5 @@
+{
+  "name": "IdeaFlow Workshop",
+  "description": "An interactive workshop tool for structured idea creation through a guided, reflective journey.",
+  "requestFramePermissions": ["microphone"]
+}

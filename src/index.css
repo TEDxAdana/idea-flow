@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ted-red: #eb0028;
+  --color-ted-black: #000000;
+  --color-ted-white: #ffffff;
+  --color-ted-gray-light: #f5f5f5;
+  --color-ted-gray-medium: #cccccc;
+  --color-ted-gray-dark: #333333;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-ted-white text-ted-black font-sans antialiased;
+  }
+}
+
+.thinking-container {
+  @apply max-w-2xl mx-auto px-6 py-12 md:py-24 min-h-screen flex flex-col;
+}
+
+.ted-button-primary {
+  @apply bg-ted-red text-white px-8 py-3 rounded-none font-bold tracking-wider transition-all hover:opacity-90 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.ted-button-secondary {
+  @apply bg-white text-ted-black border-2 border-ted-black px-8 py-3 rounded-none font-bold tracking-wider transition-all hover:bg-ted-gray-light disabled:opacity-50;
+}
+
+.ted-input {
+  @apply w-full border-b-2 border-ted-gray-medium focus:border-ted-red outline-none py-2 transition-colors bg-transparent text-lg;
+}
+
+.ted-textarea {
+  @apply w-full border-2 border-ted-gray-light focus:border-ted-red outline-none p-4 transition-colors bg-transparent text-lg min-h-[150px] resize-none;
+}
+
+/* Custom scrollbar for minimalist look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-ted-gray-light;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-ted-gray-medium;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-ted-gray-dark;
+}
